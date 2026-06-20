@@ -1,0 +1,59 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Dataset files
+dataset/*.zip
+dataset/*.json
+dataset/*.jpg
+dataset/*.png
+dataset/yolo_format/
+
+# Model weights
+models/
+runs/
+*.pt
+*.pth
+
+# Uploads and outputs
+backend/uploads/
+backend/outputs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Virtual environments
+.venv/
+*/.venv/
+
+# Dataset
+dataset/
+*/dataset/
+
+# Training outputs
+runs/
+*/runs/
+
+# Models
+models/
+*/models/
+
+# YOLO weights
+*.pt
+*.pth

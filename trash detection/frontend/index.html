@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep See - Underwater Object Detection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=3">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="logo">
+                <img src="assets/home_bg.jpg" alt="Deep See Logo" class="logo-img">
+                <span>Deep Sea</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active" data-section="home">Home</a></li>
+                <li><a href="#about" data-section="about">About</a></li>
+                <li><a href="#features" data-section="features">Features</a></li>
+                <li><a href="#contact" data-section="contact">Contact us</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main>
+            <!-- Home Section -->
+            <section id="home" class="section active">
+                <div class="hero-content">
+
+                    <div class="hero-text">
+                        <h1 class="hero-tagline">Uncover the Ocean's Hidden Waste</h1>
+                        <button class="btn btn-primary" id="start-upload-btn">
+                            Start Detection
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="section">
+                <div class="glass-section-container">
+                    <div class="glass-section-header">
+                        <h2>About Deep Sea Vision</h2>
+                        <div class="header-line"></div>
+                    </div>
+                    
+                    <div class="about-grid">
+                        <div class="about-narrative glass-card">
+                            <span class="card-badge-top">Our Mission</span>
+                            <p class="about-text-styled">
+                                Deep Sea Vision delivers smart, actionable solutions to combat ocean pollution. We use an
+                                advanced, high-speed vision model, <strong class="highlight-text">YOLOv8</strong>, trained on a massive custom
+                                dataset of diverse underwater debris and marine life. This allows us to instantly analyze images
+                                without relying on GPS.
+                            </p>
+                            <p class="about-text-styled">
+                                Our system calculates the <span class="highlight-text">Environmental Impact Score (EIS)</span>,
+                                identifying the most toxic and dangerous debris for urgent removal, and the
+                                <span class="highlight-text">Source and Prevention Score (SPS)</span>, which maps the pollution
+                                to its probable origin. We provide the crucial intelligence needed to efficiently clean up
+                                existing waste and implement targeted policies to prevent future debris.
+                            </p>
+                            <div class="badge-row">
+                                <div class="mini-badge"><span class="badge-icon">⚡</span> AI Powered</div>
+                                <div class="mini-badge"><span class="badge-icon">🌐</span> No GPS Needed</div>
+                                <div class="mini-badge"><span class="badge-icon">🐠</span> Eco-Focused</div>
+                            </div>
+                        </div>
+                        
+                        <div class="about-stats-grid">
+                            <div class="stat-glass-card border-glow-cyan">
+                                <div class="stat-icon">📊</div>
+                                <div class="stat-number">7,212</div>
+                                <div class="stat-label">Labeled Training Images</div>
+                            </div>
+                            <div class="stat-glass-card border-glow-orange">
+                                <div class="stat-icon">⏱️</div>
+                                <div class="stat-number">~180ms</div>
+                                <div class="stat-label">Inference Time (CPU/GPU)</div>
+                            </div>
+                            <div class="stat-glass-card border-glow-green">
+                                <div class="stat-icon">🎯</div>
+                                <div class="stat-number">98.0%</div>
+                                <div class="stat-label">Model Accuracy (mAP50)</div>
+                            </div>
+                            <div class="stat-glass-card border-glow-purple">
+                                <div class="stat-icon">🏷️</div>
+                                <div class="stat-number">3 Classes</div>
+                                <div class="stat-label">Plastic, Bio, ROV</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Section -->
+            <section id="features" class="section">
+                <div class="glass-section-container">
+                    <div class="glass-section-header">
+                        <h2>Key Features</h2>
+                        <div class="header-line"></div>
+                    </div>
+                    
+                    <p class="section-intro-text">
+                        The Deep Sea Vision platform is driven by two proprietary scoring modules designed for
+                        maximizing efficiency and policy development:
+                    </p>
+                    
+                    <div class="features-glass-grid">
+                        <!-- Card 1 -->
+                        <div class="feature-glass-card hover-glow-cyan">
+                            <div class="feature-glass-icon-wrapper bg-cyan">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                            </div>
+                            <h3>Descriptive EIS Scoring</h3>
+                            <p>
+                                Every detected debris item receives a precise EIS Score (0-100) along with a descriptive
+                                text detailing its specific threat (e.g., toxicity, entanglement risk). This ensures cleanup
+                                crews instantly prioritize items that pose the highest immediate ecological danger,
+                                optimizing retrieval operations.
+                            </p>
+                        </div>
+                        
+                        <!-- Card 2 -->
+                        <div class="feature-glass-card hover-glow-orange">
+                            <div class="feature-glass-icon-wrapper bg-orange">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+                            </div>
+                            <h3>SPS Origin Mapping</h3>
+                            <p>
+                                Maps the classified object to its most likely origin (e.g., 'Fishing Industry', 'Residential Runoff') and generates an immediate Prevention Focus recommendation (e.g., "Implement Storm Drain Filters"). Equips policymakers with the data necessary to stop pollution at the source.
+                            </p>
+                        </div>
+                        
+                        <!-- Card 3 -->
+                        <div class="feature-glass-card hover-glow-green">
+                            <div class="feature-glass-icon-wrapper bg-green">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2.18" ry="2.18"/><rect x="2" y="14" width="20" height="8" rx="2.18" ry="2.18"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+                            </div>
+                            <h3>RT GPU Optimization</h3>
+                            <p>
+                                Tailored to execute efficiently on portable workstation GPUs (like the RTX 4050 Laptop). The app can process real-time streams and batch processes locally with high-fidelity bounding box annotations.
+                            </p>
+                        </div>
+                        
+                        <!-- Card 4 -->
+                        <div class="feature-glass-card hover-glow-purple">
+                            <div class="feature-glass-icon-wrapper bg-purple">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                            </div>
+                            <h3>Modular API Architecture</h3>
+                            <p>
+                                Built on a decoupled Flask Backend and Vanilla HTML/CSS/JS frontend. Easy to integrate with drone camera feeds, remote web clients, or larger marine telemetry databases.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Upload/Detection Section -->
+            <section id="upload" class="section">
+                <div class="upload-container glass-panel">
+                    <div class="upload-header">
+                        <h2>Upload Your Deep Sea Media</h2>
+                    </div>
+
+                    <div class="upload-area" id="drop-zone">
+                        <div class="upload-icon-large">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="17 8 12 3 7 8"></polyline>
+                                <line x1="12" y1="3" x2="12" y2="15"></line>
+                            </svg>
+                        </div>
+                        <h3>Click to upload or drag and drop</h3>
+                        <input type="file" id="file-input" hidden accept="image/*,video/*">
+                    </div>
+
+                    <div class="preview-view hidden" id="preview-view">
+                        <div class="upload-header">
+                            <h3>Ready to Analyse?</h3>
+                        </div>
+                        <div class="result-image-wrapper">
+                            <img id="preview-image-display" src="" alt="Preview">
+                        </div>
+                        <div class="result-actions">
+                            <button class="btn btn-primary" id="analyse-btn">Analyse</button>
+                            <button class="btn btn-secondary" id="cancel-btn">Cancel</button>
+                        </div>
+                    </div>
+
+                    <div class="processing-state hidden" id="processing-view">
+                        <div class="loader"></div>
+                        <p>Analyzing marine data...</p>
+                    </div>
+
+                    <div class="result-view hidden" id="result-view">
+                        <h3>Output:</h3>
+                        <div class="result-image-wrapper">
+                            <img id="processed-image-display" src="" alt="Processed Output">
+                        </div>
+
+                        <!-- Advanced Metrics Grid -->
+                        <div class="metrics-grid">
+                            <!-- EIS Score Card -->
+                            <div class="metric-card eis-card">
+                                <h3>Environmental Impact Score</h3>
+                                <div class="score-circle">
+                                    <svg viewBox="0 0 36 36" class="circular-chart">
+                                        <path class="circle-bg"
+                                            d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                        <path class="circle" id="eis-progress" stroke-dasharray="0, 100"
+                                            d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                        <text x="18" y="20.35" class="percentage" id="eis-score-text">0</text>
+                                    </svg>
+                                </div>
+                                <p id="eis-description" class="metric-desc">Impact assessment loading...</p>
+                            </div>
+
+                            <!-- SPS Source Card -->
+                            <div class="metric-card sps-card">
+                                <h3>Source & Prevention</h3>
+                                <div class="sps-content">
+                                    <div class="sps-item">
+                                        <span class="icon">🏭</span>
+                                        <div>
+                                            <h4>Probable Source</h4>
+                                            <p id="sps-source">Identifying...</p>
+                                        </div>
+                                    </div>
+                                    <div class="sps-item">
+                                        <span class="icon">🛡️</span>
+                                        <div>
+                                            <h4>Prevention Focus</h4>
+                                            <p id="sps-prevention">Analyzing...</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Full Detection List -->
+                        <div class="detection-list-container">
+                            <h3>Detailed Analysis</h3>
+                            <div class="table-responsive">
+                                <table class="detection-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Object Class</th>
+                                            <th>EIS Score</th>
+                                            <th>Impact Description</th>
+                                            <th>Probable Source</th>
+                                            <th>Prevention Focus</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="detection-list-body">
+                                        <!-- Populated via JS -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="result-actions">
+                            <button class="btn btn-primary" id="download-btn">Download</button>
+                            <button class="btn btn-secondary" id="reset-btn">Detect Another</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="back-btn" id="back-to-home">Back to Home</button>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="section">
+                <div class="about-new-layout">
+                    <div class="about-content-wrapper">
+                        <h2>Contact Deep Sea Vision</h2>
+                        <p class="about-text">
+                            We welcome inquiries regarding our project. Please direct all questions, collaboration
+                            proposals,
+                            and technical feedback to the <strong>Deep Sea Vision Developers</strong> listed below.
+                        </p>
+
+                        <div
+                            style="margin: 30px 0; background: rgba(255,255,255,0.05); padding: 20px; border-radius: 15px; display: inline-block; min-width: 300px;">
+                            <h3 style="color: var(--primary-orange); margin-bottom: 15px; font-size: 1.1rem;">
+                                Developers' Email</h3>
+                            <ul style="list-style: none; padding: 0;">
+                                <li class="about-text" style="margin-bottom: 8px; font-size: 1.1rem;">
+                                    1mj22cd012@mvjce.edu.in</li>
+                                <li class="about-text" style="margin-bottom: 8px; font-size: 1.1rem;">
+                                    1mj22cd030@mvjce.edu.in</li>
+                                <li class="about-text" style="margin-bottom: 8px; font-size: 1.1rem;">
+                                    1mj22cd051@mvjce.edu.in</li>
+                                <li class="about-text" style="margin-bottom: 8px; font-size: 1.1rem;">
+                                    1mj22cd061@mvjce.edu.in</li>
+                            </ul>
+                        </div>
+
+                        <p class="about-text">
+                            We aim to connect with researchers, environmental agencies, and partners globally to advance
+                            marine conservation.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+    </div>
+    <script src="script.js?v=2"></script>
+</body>
+
+</html>
