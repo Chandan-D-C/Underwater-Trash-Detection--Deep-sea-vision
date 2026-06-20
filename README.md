@@ -135,9 +135,11 @@ Automated detection significantly reduces manual inspection time while enabling 
 
 ## Dashboard
 
-![Dashboard Screenshot](images/dashboard.png)
+<img width="1912" height="906" alt="Screenshot 2026-06-20 210915" src="https://github.com/user-attachments/assets/7272cd4b-fb57-4a15-ac20-d09a8832d132" />
 
-![Detection Results](images/results.png)
+<img width="1861" height="906" alt="Screenshot 2026-06-20 211542" src="https://github.com/user-attachments/assets/f302096f-f7a7-4c9c-9fbf-bcf438b7494d" />
+<img width="1892" height="888" alt="Screenshot 2026-06-20 211559" src="https://github.com/user-attachments/assets/ffefb670-a67b-44c5-9867-232f3f21d5ca" />
+
 
 ### Features
 
